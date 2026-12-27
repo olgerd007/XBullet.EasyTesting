@@ -6,6 +6,17 @@ The project follows Semantic Versioning. Package versions are produced from GitH
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-27
+
+### Fixed
+
+- Update vulnerable transitive dependencies that blocked NuGet restore in CI and CodeQL.
+  Keep vulnerability auditing enabled for the full dependency graph.
+
+### Changed
+
+- Refresh stable NuGet dependencies and SHA-pinned GitHub Actions, including both CodeQL steps.
+
 ## [1.3.0] - 2026-10-23
 
 ### Added

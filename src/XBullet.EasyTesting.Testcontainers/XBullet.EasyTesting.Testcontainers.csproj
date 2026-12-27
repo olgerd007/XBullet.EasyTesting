@@ -8,13 +8,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Testcontainers.Azurite" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.Kafka" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.MsSql" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.PostgreSql" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.RabbitMq" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.Redis" Version="4.15.0" />
-    <PackageReference Include="Testcontainers.ServiceBus" Version="4.15.0" />
+    <PackageReference Include="Testcontainers.Azurite" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.Kafka" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.MsSql" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.PostgreSql" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.RabbitMq" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.Redis" Version="4.17.0" />
+    <PackageReference Include="Testcontainers.ServiceBus" Version="4.17.0" />
     <ProjectReference Include="..\XBullet.EasyTesting\XBullet.EasyTesting.csproj" />
   </ItemGroup>
 
