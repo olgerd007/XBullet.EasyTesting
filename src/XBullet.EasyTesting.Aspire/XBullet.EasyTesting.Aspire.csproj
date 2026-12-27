@@ -8,10 +8,16 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Aspire.Hosting.Testing" Version="13.6.0" />
+    <PackageReference Include="Aspire.Hosting.Testing" Version="13.6.5" />
     <!-- Keep Aspire's transitive MessagePack dependency on its patched 2.x release. -->
-    <PackageReference Include="MessagePack" Version="2.5.303" />
+    <PackageReference Include="MessagePack" Version="2.5.315" />
+    <!-- Aspire 13.6.5 still references a vulnerable YAML parser. -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <ProjectReference Include="..\XBullet.EasyTesting\XBullet.EasyTesting.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0'">
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
